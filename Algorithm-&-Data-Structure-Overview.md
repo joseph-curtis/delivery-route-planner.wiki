@@ -120,18 +120,31 @@ Hash tables have several strengths and weaknesses:
 
 # C1. Identification Information
 
-This is the header of the `_main.py_` file, with identification clearly shown.
+This is the header of the _`main.py`_ file, with identification clearly shown.
 
- ![](RackMultipart20230507-1-mcx2jn_html_235f3e3fb97f148d.png)
+ <a href="https://i.ibb.co/cwN7Pc8/C1-screenshot.png">
+ <img src="https://i.ibb.co/cwN7Pc8/C1-screenshot.png" width="528" height="375" alt="main.py file header identification" title="main.py file header identification">
+ </a>
 
 # C2. Process and Flow Comments
 
 Class and method docstrings are shown in white text. In-line comments that document step-by-step are shown in blue.
 
- ![](RackMultipart20230507-1-mcx2jn_html_58333aecea9c7c6e.png)
- ![](RackMultipart20230507-1-mcx2jn_html_2e7e8a40db3d83e2.png)
- ![](RackMultipart20230507-1-mcx2jn_html_9b9cbfd078a17f8d.png)
- ![](RackMultipart20230507-1-mcx2jn_html_2abd07b77b0e8ff1.png)
+ <a href="https://i.ibb.co/2tqHydH/C2a-screenshot.png">
+ <img src="https://i.ibb.co/2tqHydH/C2a-screenshot.png" width="658" height="690" alt="class docstring (code screenshot)" title="Class docstring">
+ </a>
+
+ <a href="https://i.ibb.co/M8x6Yb1/C2b-screenshot.png">
+ <img src="https://i.ibb.co/M8x6Yb1/C2b-screenshot.png" width="597" height="576" alt="method docstring (code screenshot)" title="method docstring">
+ </a>
+
+ <a href="https://i.ibb.co/X2bcrqX/C2c-screenshot.png">
+ <img src="https://i.ibb.co/X2bcrqX/C2c-screenshot.png" width="547" height="469" alt="in-line comments shown in main (code screenshot)" title="in-line comments shown in main">
+ </a>
+
+ <a href="https://i.ibb.co/KzDb3fb/C2d-screenshot.png">
+ <img src="https://i.ibb.co/KzDb3fb/C2d-screenshot.png" width="617" height="672" alt="in-line comments showing step-by-step details" title="in-line comments showing step-by-step details">
+ </a>
 
 ***
 
@@ -167,25 +180,35 @@ The program has four functions accessible from the main menu. Option 1 shows all
 
 # G1. First Status Check
 
-![](RackMultipart20230507-1-mcx2jn_html_de1904c6da63d9c.png)
+ <a href="https://i.ibb.co/0VZjt3d/G1-screenshot.png">
+ <img src="https://i.ibb.co/0VZjt3d/G1-screenshot.png" width="614" height="606" alt="first status check" title="first status check">
+ </a>
 
 # G2. Second Status Check
 
-![](RackMultipart20230507-1-mcx2jn_html_e998f1e3e44f73af.png)
+ <a href="https://i.ibb.co/W2HcjkR/G2-screenshot.png">
+ <img src="https://i.ibb.co/W2HcjkR/G2-screenshot.png" width="616" height="604" alt="second status check" title="second status check">
+ </a>
 
 # G3. Third Status Check
 
-![](RackMultipart20230507-1-mcx2jn_html_b0ccc77bd9723102.png)
+ <a href="https://i.ibb.co/gmd1wYV/G3-screenshot.png">
+ <img src="https://i.ibb.co/gmd1wYV/G3-screenshot.png" width="616" height="607" alt="third status check" title="third status check">
+ </a>
 
 ***
 
 # H. Screenshots of Code Execution
 
-![](RackMultipart20230507-1-mcx2jn_html_37c09985882993ab.png)
+ <a href="https://i.ibb.co/Gcr0WMB/H1-screenshot.png">
+ <img src="https://i.ibb.co/Gcr0WMB/H1-screenshot.png" width="664" height="690" alt="menu option 1 code execution screenshot" title="menu option 1 code execution">
+ </a>
 
 Examples showing option #2:
 
-![](RackMultipart20230507-1-mcx2jn_html_679e24ead3def6f8.png)
+ <a href="https://i.ibb.co/K7XHZ90/H2-screenshot.png">
+ <img src="https://i.ibb.co/K7XHZ90/H2-screenshot.png" width="593" height="566" alt="menu option 2 code execution screenshot examples" title="menu option 2 code execution examples">
+ </a>
 
 ***
 
