@@ -20,7 +20,9 @@ The function is self-adjusting because it is dependent on the state of the truck
 
 ***
 
-# B1. Logic Comments
+# B. Program Overview
+
+## B1. Logic Comments
 
 The `truck_deliver_packages` function is responsible for delivering packages by calculating the optimal route for the delivery truck to visit each package destination and deliver the packages. The function employs a self-adjusting nearest neighbor algorithm to determine the order in which to deliver the packages. Here's an outline of the algorithm's logic using pseudocode:
 
@@ -63,11 +65,11 @@ The pseudocode describes the following steps:
 6. Repeat steps 2-5 until all packages have been delivered.
 7. Return the delivery truck with its updated route and package delivery status.
 
-# B2. Development Environment
+## B2. Development Environment
 
 The development environment I used for this Python project includes IntelliJ PyCharm 2022.3.3 (Community Edition) using Python 3.11.2 and Windows 10 operating system running on an x86-64 AMD Ryzen 7 processor. No external libraries were used, as stated in the requirements.
 
-# B3. Space-Time and Big-O
+## B3. Space-Time and Big-O
 
 To analyze the time and space complexity of the program, we examine each function:
 
@@ -84,7 +86,7 @@ To analyze the time and space complexity of the program, we examine each functio
 
 Therefore, the overall time complexity of the program is $O(n^2)$, and the space complexity is $O(n)$, where $n$ is the number of packages in the truck.
 
-# B4. Scalability and Adaptability
+## B4. Scalability and Adaptability
 
 The previous solution is capable of scaling and adapting to a growing number of packages because it uses a simple and efficient algorithm that does not depend on the number of cities or packages. However, the solution does have some shortcomings when it comes to scaling. As the number of packages grows, the algorithm will take longer to find the nearest package destination, but the time complexity of the algorithm is $O(n^2)$, which means it is not overly sensitive to a growing number of packages, given the maximum number of packages each truck can carry (sixteen).
 
@@ -94,23 +96,23 @@ The main advantage of using a chaining hash map to store packages is that it pro
 
 Another advantage of a chaining hash map is that it can adapt to a growing number of packages by resizing the map when necessary. As the number of packages delivered per day increases, the load factor of the map also increases, which can lead to decreased performance. To mitigate this, a chaining hash map can be resized during initialization by increasing the number of buckets, which will distribute the packages more evenly and improve performance.
 
-# B5. Software Efficiency and Maintainability
+## B5. Software Efficiency and Maintainability
 
 The software is efficient, in that the Big-O time complexity of the entire program is $O(n^2)$ which is polynomial time. This ensures the program will not slow down significantly with ever larger and larger packages delivered per day.
 
 The software is easy to maintain because it is divided into smaller modules that focus on each step of the program in operation (data modeling, program initialization, user interface). Each class is separate and has a distinct function. The project overall has comments explaining critical steps carried out, and each class and method had NumPy docstrings for documentation. This easily allows future developers to review and summarize key components while reviewing the code. Processes that appear more than once are compartmentalized into a function, which can be called as often as needed. This hides implementation details which can be useful when getting an overall general picture of a complex function.
 
-# B6. Self-Adjusting Data Structures
+## B6. Self-Adjusting Data Structures
 
 Hash tables have several strengths and weaknesses:
 
-### Strengths:
+#### Strengths:
 
 1. Fast retrieval: Hash tables provide very fast retrieval of data, with an average time complexity of $O(1)$ or constant time, for most operations. This makes them ideal for applications that require fast data access.
 2. Key-value structure: Hash tables can store key-value pairs of any data type, making them versatile and adaptable to a wide range of applications.
 3. Memory efficiency: Hash tables can store a large amount of data in a small amount of memory, making them a good choice for applications with limited memory resources.
 
-### Weaknesses:
+#### Weaknesses:
 
 1. Hash collisions: Hash tables can experience collisions when two different keys map to the same hash value. This can slow down access times, as additional work is required to resolve the collision.
 2. Limited sorting: Hash tables do not support sorting by the keys. This can be problematic when sorting is required for certain operations.
@@ -118,7 +120,13 @@ Hash tables have several strengths and weaknesses:
 
 ***
 
-# C1. Identification Information
+# C. Original Code
+
+Project source files are found under the src/ directory; main.py has identifying comments, and each module has documentation within.
+
+\* See: [project source files](https://github.com/joseph-curtis/delivery-route-planner/tree/master/src)
+
+## C1. Identification Information
 
 This is the header of the _`main.py`_ file, with identification clearly shown.
 
@@ -126,7 +134,7 @@ This is the header of the _`main.py`_ file, with identification clearly shown.
  <img src="https://i.ibb.co/cwN7Pc8/C1-screenshot.png" width="528" height="375" alt="main.py file header identification" title="main.py file header identification">
  </a>
 
-# C2. Process and Flow Comments
+## C2. Process and Flow Comments
 
 Class and method docstrings are shown in white text. In-line comments that document step-by-step are shown in blue.
 
@@ -152,7 +160,7 @@ Class and method docstrings are shown in white text. In-line comments that docum
 
 The provided code has an implementation of a Chaining Hash table, which is a suitable data structure for storing package information and performing well in a nearest-neighbor algorithm. Hash tables can provide fast access to values based on their keys, making them useful for implementing lookup tables, which is how the hash map is used in this program.
 
-# D1. Explanation of Data Structure
+## D1. Explanation of Data Structure
 
 In the `ChainingHashTable` data structure, package IDs are used as keys to store and retrieve package information. The hash table stores data by hashing the key (in this case, the package ID) to an index in the hash table using the built-in `hash()` function. This index is then used to determine the bucket (a list) where the data is stored.
 
@@ -178,19 +186,19 @@ The method get(key) within the hash table class performs a look-up using the pac
 
 The program has four functions accessible from the main menu. Option 1 shows all packages and statuses at the end of the day. Option 2 has the user input a time and package ID and shows that package's status at the given time. Option 3 shows the status of all packages at the user-given time. Option 4 exits the program.
 
-# G1. First Status Check
+## G1. First Status Check
 
  <a href="https://i.ibb.co/0VZjt3d/G1-screenshot.png">
  <img src="https://i.ibb.co/0VZjt3d/G1-screenshot.png" width="614" height="606" alt="first status check" title="first status check">
  </a>
 
-# G2. Second Status Check
+## G2. Second Status Check
 
  <a href="https://i.ibb.co/W2HcjkR/G2-screenshot.png">
  <img src="https://i.ibb.co/W2HcjkR/G2-screenshot.png" width="616" height="604" alt="second status check" title="second status check">
  </a>
 
-# G3. Third Status Check
+## G3. Third Status Check
 
  <a href="https://i.ibb.co/gmd1wYV/G3-screenshot.png">
  <img src="https://i.ibb.co/gmd1wYV/G3-screenshot.png" width="616" height="607" alt="third status check" title="third status check">
@@ -212,7 +220,9 @@ Examples showing option #2:
 
 ***
 
-# I1. Strengths of Chosen Algorithm
+# I. Nearest-Neighbor Algorithm Justification
+
+## I1. Strengths of Chosen Algorithm
 
 Two strengths of the nearest neighbor algorithm used in the package delivery project are:
 
@@ -222,7 +232,7 @@ Two strengths of the nearest neighbor algorithm used in the package delivery pro
 
 Overall, these strengths make the nearest neighbor algorithm an excellent choice for the package delivery project, as it allows the delivery process to be completed efficiently and adapt to changing circumstances.
 
-# I2. Verification of Algorithm
+## I2. Verification of Algorithm
 
 The algorithm used in the application meets all the requirements of the solution by:
 
@@ -234,7 +244,7 @@ The algorithm used in the application meets all the requirements of the solution
   - Select Option 3; enter 0800 for 8:00 a.m. Note that packages #3, #18, #36, and #38 are all delivered by truck 2, as required.
   - Select Option 3; enter a time before 9:05 a.m. Note that packages #6, #25, #28, and #32 all have the status "Delayed on flight". Selecting 9:05 a.m. shows the package's status as waiting at the hub until the packages are finally picked up by truck 1 at 9:37 a.m.
 
-# I3. Other possible Algorithms
+## I3. Other possible Algorithms
 
 Two algorithms different from the nearest neighbor algorithm (provided in [Section A: Algorithm Identification](#a-algorithm-identification)) that could meet the scenario's requirements are:
 
@@ -250,13 +260,17 @@ Two algorithms different from the nearest neighbor algorithm (provided in [Secti
 
 &mdash; Soni Upadhyay, _Simplilearn_, (February 13 2023)
 
-# I3A. Algorithm Differences
+## I3A. Algorithm Differences
+
+#### Bellman-Ford & nearest-neighbor
 
 Here are two attributes that can be compared between the Bellman-Ford algorithm and the nearest neighbor algorithm:
 
 1. **Time complexity:** The Bellman-Ford algorithm has a time complexity of $O(V \cdot E)$, where $V$ is the number of vertices in the graph and $E$ is the number of edges (Lumunge, 2021). On the other hand, the nearest neighbor algorithm has a time complexity of $O(n^2)$, where $n$ is the number of packages to be delivered (Weru, 2019). In general, the Bellman-Ford algorithm is slower than the nearest neighbor algorithm, especially when the graph is dense and has many edges. However, the Bellman-Ford algorithm can handle negative edge weights, which the nearest neighbor algorithm cannot.
 
 2. **Optimality:** The Bellman-Ford algorithm guarantees that it will find the shortest path from a source vertex to all other vertices in the graph, as long as there are no negative-weight cycles in the graph. This means that the solution provided by the Bellman-Ford algorithm is optimal. On the other hand, the nearest neighbor algorithm does not guarantee an optimal solution. Although the nearest neighbor algorithm is a heuristic algorithm that tries to find a good solution, it may not always find the shortest path. In practice, the solution provided by the nearest neighbor algorithm may be close to optimal, but there is no guarantee.
+
+#### Dijkstra's & nearest-neighbor
 
 Dijkstra's algorithm and the nearest neighbor algorithm are both used for finding the shortest path in a graph. However, there are several differences between the two algorithms, including:
 
@@ -272,7 +286,9 @@ One improvement to the application would be to automate the loading of the truck
 
 ***
 
-# K1. Verification of Data Structure
+# K. Chaining Hash Table Data Structure Justification
+
+## K1. Verification of Data Structure
 
 The data structure used in the application meets all the requirements:
 
@@ -282,21 +298,21 @@ The data structure used in the application meets all the requirements:
 - An efficient hash table with a look-up function is present (as mentioned in [Section D: Data Structure](#d-data-structure) and [Section F: Look-Up Function](#f-look-up-function)).
 - The package information and status can be verified through the user interface, and all information is accurate (as shown in [Section G: Interface](#g-interface)).
 
-# K1A. Efficiency
+## K1A. Efficiency
 
 Adding packages to the hash table does not affect the time complexity of the look-up function until the number of packages in the hash table exceeds the number of buckets used (the default is set to 31). This assumes packages have sequential IDs and start at ID #1. When the number of packages exceeds the number of buckets, at least one bucket must hold more than one package object, which means the look-up function must search the bucket's list of packages. This is because the type of data structure used is a chaining hash table that does not automatically resize itself. If a hash table can be resized so that there are at least as many buckets as there are objects stored, the time complexity of the lookup function will be $O(1)$. Otherwise, the time complexity of a chaining hash table is $O(n)$, where $n$ is the number of objects (packages) stored in the bucket to be searched.
 
-# K1B. Overhead
+## K1B. Overhead
 
 Adding packages to the hash table adds to the data structure space usage in a linear fashion. This is because the overhead of the chaining hash table is set up when the table is first initialized and does not change when adding or removing package objects. The space complexity of the data structure is $O(n \cdot b)$ where $n$ is the number of packages to store within the hash table, and $b$ is the number of bytes a single package object takes up.
 
-# K1C. Implications
+## K1C. Implications
 
 Adding trucks does not affect the look-up time or space usage of the hash table. This is because all packages are stored in a single hash table without any truck info. Trucks have lists that hold references to packages, but that does not affect the space usage of the hash table itself, nor does having multiple trucks referencing the same hash table affect in any way the look-up time.
 
 Adding cities (destination vertices) also does not affect the look-up time or space usage of the hash table. This is because the hash table in this application is only used to store information associated with packages. Each package has a vertex stored as the destination, but that is independent of how many total vertices there are to choose from. Vertices are stored in the Graph data structure.
 
-# K2. Other Data Structures
+## K2. Other Data Structures
 
 Two data structures that can be used to store packages for delivery are:
 
@@ -305,11 +321,15 @@ Two data structures that can be used to store packages for delivery are:
 
 # K2a. Data Structure Differences
 
+#### Binary Search Tree & Chaining Hash Table
+
 A binary search tree and a chaining hash table are two different data structures used for storing and retrieving information efficiently. Here's a comparison between the two data structures:
 
 1. **Structure:** A binary search tree is a hierarchical data structure where each node has at most two children (left and right), and all the nodes on the left subtree of a node have a smaller value than the node itself, and all the nodes on the right subtree of a node have a larger value than the node itself.
  On the other hand, a chaining hash table is an array of linked lists where each element of the array is a bucket that can hold multiple values. The hash function is used to determine the index of the array where the value will be stored. If two different keys hash to the same index, they are stored in the same linked list (chained) associated with that index.
 2. **Usage:** A binary search tree is suitable for scenarios where the data is sorted and the search operations are frequent, and the data is not uniformly distributed. A chaining hash table is suitable for scenarios where the search operations are frequent, the data is uniformly distributed, and the size of the dataset is known.
+
+#### Priority Queue & Chaining Hash Table
 
 A priority queue and a chaining hash table are two additional data structures that can be used in a program to deliver packages. Here are two attributes to compare them:
 
