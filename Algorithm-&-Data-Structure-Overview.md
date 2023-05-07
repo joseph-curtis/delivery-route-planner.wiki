@@ -319,7 +319,7 @@ Two data structures that can be used to store packages for delivery are:
 1. **Binary Search Tree:** A binary search tree is a tree data structure in which each node has at most two children, and the left child is always less than the parent, while the right child is always greater than the parent. Binary search trees have efficient search, insertion, and deletion operations, which makes them suitable for storing and retrieving package objects.
 2. **Priority Queue:** A priority queue is an abstract data type that stores elements in a particular order. Each element is assigned a priority and elements with higher priority are dequeued first. Priority queues can be implemented using a variety of data structures such as heaps, binary trees, and arrays. They are useful for storing packages that need to be delivered in a specific order, such as packages with the highest priority or packages that need to be delivered first.
 
-# K2a. Data Structure Differences
+## K2a. Data Structure Differences
 
 #### Binary Search Tree & Chaining Hash Table
 
