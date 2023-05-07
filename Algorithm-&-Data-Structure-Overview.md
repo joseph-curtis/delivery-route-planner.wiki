@@ -1,4 +1,4 @@
-> **WGUPS Algorithm Overview**<br>
+> <ins>**WGUPS Algorithm Overview**</ins><br>
 > Joseph Curtis<br>
 > 5/07/2023<br>
 > C950 Data Structures and Algorithms II
@@ -175,13 +175,13 @@ The hash table has a function, `insert(key, value)` which is how data is stored 
 
 # F. Look-Up Function
 
-The method get(key) within the hash table class performs a look-up using the package's ID as the key and returning the package object as the value associated with that key. Again, the package object is the container that holds all the details about a specific package (as mentioned in [Section E: Hash Table](#e-hash-table)).
+The method `get(key)` within the hash table class performs a look-up using the package's ID as the key and returning the package object as the value associated with that key. Again, the package object is the container that holds all the details about a specific package (as mentioned in [Section E: Hash Table](#e-hash-table)).
 
 ***
 
 # G. Interface
 
-The program has four functions accessible from the main menu. Option 1 shows all packages and statuses at the end of the day. Option 2 has the user input a time and package ID and shows that package's status at the given time. Option 3 shows the status of all packages at the user-given time. Option 4 exits the program.
+The program has four functions accessible from the main menu. Option `1` shows all packages and statuses at the end of the day. Option `2` has the user input a time and package ID and shows that package's status at the given time. Option `3` shows the status of all packages at the user-given time. Option `4` exits the program.
 
 ## G1. First Status Check
 
@@ -209,7 +209,7 @@ The program has four functions accessible from the main menu. Option 1 shows all
  <img src="https://i.ibb.co/Gcr0WMB/H1-screenshot.png" width="664" height="690" alt="menu option 1 code execution screenshot" title="menu option 1 code execution">
  </a>
 
-Examples showing option #2:
+Examples showing option `2` :
 
  <a href="https://i.ibb.co/K7XHZ90/H2-screenshot.png">
  <img src="https://i.ibb.co/K7XHZ90/H2-screenshot.png" width="593" height="566" alt="menu option 2 code execution screenshot examples" title="menu option 2 code execution examples">
@@ -233,13 +233,13 @@ Overall, these strengths make the nearest neighbor algorithm an excellent choice
 
 The algorithm used in the application meets all the requirements of the solution by:
 
-- Keeping track of the total combined miles traveled by all trucks, and ensuring it is less than 140. The total miles are printed at the end of Option 1 and Option 3 reports, and it states 115.6 combined miles traveled.
+- Keeping track of the total combined miles traveled by all trucks, and ensuring it is less than 140. The total miles are printed at the end of Option `1` and Option `3` reports, and it states 115.6 combined miles traveled.
 - All packages were delivered before the delivery deadline.
 - Packages were delivered according to their delivery requirements. This is shown in the application interface:
-  - Select Option 2 to view package #9. Note that for any time before 10:20 a.m., package #9 status is "wrong address listed". The package leaves the hub at 10:20 a.m. on truck 2.
-  - Select Option 3; enter 0800 for 8:00 a.m. Note that packages #13, #14, #15. #16, #19, and #20 all go out for delivery on truck 1, the same truck (to be delivered together).
-  - Select Option 3; enter 0800 for 8:00 a.m. Note that packages #3, #18, #36, and #38 are all delivered by truck 2, as required.
-  - Select Option 3; enter a time before 9:05 a.m. Note that packages #6, #25, #28, and #32 all have the status "Delayed on flight". Selecting 9:05 a.m. shows the package's status as waiting at the hub until the packages are finally picked up by truck 1 at 9:37 a.m.
+  - Select Option `2` to view package #9. Note that for any time before 10:20 a.m., package #9 status is "wrong address listed". The package leaves the hub at 10:20 a.m. on truck 2.
+  - Select Option `3`; enter 0800 for 8:00 a.m. Note that packages #13, #14, #15. #16, #19, and #20 all go out for delivery on truck 1, the same truck (to be delivered together).
+  - Select Option `3`; enter 0800 for 8:00 a.m. Note that packages #3, #18, #36, and #38 are all delivered by truck 2, as required.
+  - Select Option `3`; enter a time before 9:05 a.m. Note that packages #6, #25, #28, and #32 all have the status "Delayed on flight". Selecting 9:05 a.m. shows the package's status as waiting at the hub until the packages are finally picked up by truck 1 at 9:37 a.m.
 
 ## I3. Other possible Algorithms
 
