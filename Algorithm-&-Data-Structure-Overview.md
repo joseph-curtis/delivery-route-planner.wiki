@@ -157,7 +157,7 @@ The hash table has a function, `insert(key, value)` which is how data is stored 
 
 # F. Look-Up Function
 
-The method get(key) within the hash table class performs a look-up using the package's ID as the key and returning the package object as the value associated with that key. Again, the package object is the container that holds all the details about a specific package (as mentioned in [Section E: Hash Table](#e.-hash-table)).
+The method get(key) within the hash table class performs a look-up using the package's ID as the key and returning the package object as the value associated with that key. Again, the package object is the container that holds all the details about a specific package (as mentioned in [Section E: Hash Table](#e-hash-table)).
 
 ***
 
@@ -213,7 +213,7 @@ The algorithm used in the application meets all the requirements of the solution
 
 # I3. Other possible Algorithms
 
-Two algorithms different from the nearest neighbor algorithm (provided in [Section A: Algorithm Identification](#a.-algorithm-identification)) that could meet the scenario's requirements are:
+Two algorithms different from the nearest neighbor algorithm (provided in [Section A: Algorithm Identification](#a-algorithm-identification)) that could meet the scenario's requirements are:
 
 #### 1. Dijkstra's algorithm.
 
@@ -256,8 +256,8 @@ The data structure used in the application meets all the requirements:
 - Keeping track of the total combined miles traveled by all trucks, and ensuring it is less than 140. The total miles traveled by all trucks is 115.6 combined.
 - All packages were delivered before the delivery deadline.
 - All packages were delivered according to their delivery specifications.
-- An efficient hash table with a look-up function is present (as mentioned in [Section D: Data Structure](#d.-data-structure) and [Section F: Look-Up Function](#f.-look-up-function)).
-- The package information and status can be verified through the user interface, and all information is accurate (as shown in [Section G: Interface](#g.-interface)).
+- An efficient hash table with a look-up function is present (as mentioned in [Section D: Data Structure](#d-data-structure) and [Section F: Look-Up Function](#f-look-up-function)).
+- The package information and status can be verified through the user interface, and all information is accurate (as shown in [Section G: Interface](#g-interface)).
 
 # K1A. Efficiency
 
