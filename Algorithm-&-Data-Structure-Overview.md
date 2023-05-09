@@ -21,7 +21,7 @@ The function is self-adjusting because it is dependent on the state of the truck
 
 ## B1. Logic Comments
 
-The `truck_deliver_packages` function is responsible for delivering packages by calculating the optimal route for the delivery truck to visit each package destination and deliver the packages. The function employs a self-adjusting nearest neighbor algorithm to determine the order in which to deliver the packages. Here's an outline of the algorithm's logic using pseudocode:
+The `truck_deliver_packages` function is responsible for delivering packages by calculating the optimal route for the delivery truck to visit each package destination and deliver the packages. The function employs a self-adjusting nearest neighbor algorithm to determine the order in which to deliver the packages. Here's an outline of the algorithm's logic using pseudo-code:
 
     DEFINE function truck_deliver_packages(truck, city_map):
     SET current_address to starting_address
@@ -77,7 +77,7 @@ The `truck_deliver_packages` function is responsible for delivering packages by 
     RETURN truck
 
 
-The pseudocode describes the following steps:
+The pseudo-code describes the following steps:
 
 1. Set the current address to the starting address of the delivery truck.
 2. For each package in the truck's inventory:
