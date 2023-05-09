@@ -23,44 +23,73 @@ The function is self-adjusting because it is dependent on the state of the truck
 
 The `truck_deliver_packages` function is responsible for delivering packages by calculating the optimal route for the delivery truck to visit each package destination and deliver the packages. The function employs a self-adjusting nearest neighbor algorithm to determine the order in which to deliver the packages. Here's an outline of the algorithm's logic using pseudocode:
 
-    truck_deliver_packages(truck, city_map):
-        current_address = starting_address
-        for-each package in truck.package_list:
-            nearest_package_address = min_distance_address_from(current_address, city_map, truck.package_list)
-    
-            # Travel to the nearest package destination
-            distance_to_package = distance_between(current_address, nearest_package_address, city_map)
-            travel_time = distance_to_package / truck.speed_mi_hr
-            truck.miles_traveled += distance_to_package
-            truck.travel_delta = datetime.timedelta(hours=travel_time)
-    
-            # Deliver the package(s)
-            for-each package in truck.package_list:
-                if package.destination == nearest_package_address:
-                    delivery_time = truck.departure_time + truck.travel_delta
-                    package.time_delivered = delivery_time
-                    package.status = "Delivered: " + delivery_time
-                    truck.package_list.remove(package)
-                end-if
-            
-            # Update the current address to the next package destination
-            current_address = nearest_package_address
-            end-for-loop
-    
-        end-for-loop
-        # Return the delivery truck after delivering all the packages
-        return truck
+    DEFINE function truck_deliver_packages(truck, city_map):
+    SET current_address to starting_address
+    FOR-EACH package in the truck_packages list:
+        # Get the address in the truck_packages list closest to current_address
+        1. SET closest_distance variable to infinity
+        2. SET nearest_package_address variable to the current_address
+        3. FOR-EACH package in the truck_packages list:
+              a. CHECK the distance between current_address and the package's 
+                 destination in the city_map's edge_weights dictionary
+              b. IF the distance is found,
+                 AND the distance is LESS THAN the closest_distance:
+                     i. UPDATE the closest_distance to this value
+                    ii. UPDATE the nearest_package_address to the 
+                        package's destination
+              c. IF the distance IS NOT found, print an error message       
+                 indicating that there is no edge between the current_address
+                 and package's destination in the city_map graph
+        END-FOR-LOOP
+
+        # Travel to the nearest package destination
+        4. TRY the following:
+              a. CHECK the distance between current_address and 
+                 nearest_package_address in the city_map's edge_weights dictionary
+              b. IF the distance is found, SET the distance_to_package variable 
+                 to this value
+        5. IF the distance IS NOT found:
+               Print an error message indicating that there is no edge between 
+               current_address and nearest_package_address in the city_map graph
+
+        # Update the truck’s miles traveled and get time delta
+        6. ADD distance_to_package to the truck’s miles_traveled
+        7. SET travel_time_hours to: distance_to_package / truck.speed_mi_hr
+        8. CALL from datetime function timedelta(hours=travel_time_hours),
+           and SET travel_delta to the returned value
+
+        # Deliver the package(s)
+        9. FOR-EACH package in the truck_packages list:
+              a. IF the package’s destination EQUALS nearest_package_address:
+                     i. SET delivery_time to: truck.departure_time + travel_delta
+                    ii. SET the package’s time_delivered to: delivery_time
+                   iii. SET the package’s status to the concatenated string: 
+                        ("Delivered: " + delivery_time)
+                    iv. REMOVE the package from the truck_packages list
+              END-IF
+
+              # Update the current address to the next package destination
+              b. SET current_address to: nearest_package_address
+        END-FOR-LOOP
+
+    END-FOR-LOOP
+    # Return the delivery truck after delivering all the packages
+    RETURN truck
 
 
 The pseudocode describes the following steps:
 
 1. Set the current address to the starting address of the delivery truck.
-2. For each package in the truck's inventory, find the nearest package destination using the `min_distance_address_from` function.
-3. Travel to the nearest package destination by calculating the distance and travel time and updating the truck's attributes.
-4. Deliver the package by updating the package's delivery time and status and removing it from the truck's inventory.
-5. Update the current address to the next package destination.
-6. Repeat steps 2-5 until all packages have been delivered.
-7. Return the delivery truck with its updated route and package delivery status.
+2. For each package in the truck's inventory:
+    1. Find the nearest package destination to the truck’s current position.
+    2. Travel to the nearest package destination by calculating the distance and travel time and updating the truck's attributes.
+    3. Deliver the package by updating the package's delivery time and status and removing it from the truck's inventory.
+    4. Update the truck's current address to the package destination.
+3. Repeat steps i &ndash; iv until all packages have been delivered.
+4. Return the delivery truck with its updated route and package delivery status.
+
+**_Note:_** The above pseudo-code assumes that the `Vertex` and `Graph` classes have already been defined elsewhere in the code. The Vertex class represents a point on a map and has a label attribute, while the Graph class represents a map of the city and has an `edge_weights` dictionary that maps pairs of Vertex objects to distances between them. The `truck_packages` list contains package objects with a destination attribute that is a Vertex object. The `timedelta` function is a built-in Python function within the `datetime` class.
+
 
 ## B2. Development Environment
 
