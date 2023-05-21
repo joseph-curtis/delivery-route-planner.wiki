@@ -1,6 +1,6 @@
 > <ins>**WGUPS Algorithm Overview**</ins><br>
 > Joseph Curtis<br>
-> 5/07/2023<br>
+> 5/09/2023<br>
 > C950 Data Structures and Algorithms II
 
 # Introduction
