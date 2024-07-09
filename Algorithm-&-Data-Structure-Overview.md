@@ -274,13 +274,13 @@ The algorithm used in the application meets all the requirements of the solution
 
 Two algorithms different from the nearest neighbor algorithm (provided in [Section A: Algorithm Identification](#a-algorithm-identification)) that could meet the scenario's requirements are:
 
-#### Bellman-Ford Algorithm.
+#### Bellman-Ford Algorithm
 
 > "The Bellman-Ford algorithm emulates the shortest paths from a single source vertex to all other vertices in a weighted digraph. It is slower than Dijkstra's algorithm for the same problem but more versatile because it can handle graphs with some edge weights that are negative numbers. Alfonso Shimbel proposed the algorithm in 1955, but it is now named after Richard Bellman and Lester Ford Jr., who brought it out in 1958 and 1956. In 1959, Edward F. Moore published a variation of the algorithm, sometimes referred to as the Bellman-Ford–Moore algorithm."
 
 &mdash; Soni Upadhyay, _Simplilearn_, (February 13 2023)
 
-#### Dijkstra's algorithm.
+#### Dijkstra's algorithm
 
 > "Dijkstra's algorithm is a popular algorithms _[sic]_ for solving many single-source shortest path problems having non-negative edge weight in the graphs i.e., it is to find the shortest distance between two vertices on a graph. It was conceived by Dutch computer scientist Edsger W. Dijkstra in 1956."
 
