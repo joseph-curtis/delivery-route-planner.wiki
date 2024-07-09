@@ -274,17 +274,17 @@ The algorithm used in the application meets all the requirements of the solution
 
 Two algorithms different from the nearest neighbor algorithm (provided in [Section A: Algorithm Identification](#a-algorithm-identification)) that could meet the scenario's requirements are:
 
-#### 1. Dijkstra's algorithm.
-
-> "Dijkstra's algorithm is a popular algorithms _[sic]_ for solving many single-source shortest path problems having non-negative edge weight in the graphs i.e., it is to find the shortest distance between two vertices on a graph. It was conceived by Dutch computer scientist Edsger W. Dijkstra in 1956."
-
-&mdash; itsadityash, _GeeksforGeeks_, (March 10 2023)
-
-#### 2. Bellman-Ford Algorithm.
+#### Bellman-Ford Algorithm.
 
 > "The Bellman-Ford algorithm emulates the shortest paths from a single source vertex to all other vertices in a weighted digraph. It is slower than Dijkstra's algorithm for the same problem but more versatile because it can handle graphs with some edge weights that are negative numbers. Alfonso Shimbel proposed the algorithm in 1955, but it is now named after Richard Bellman and Lester Ford Jr., who brought it out in 1958 and 1956. In 1959, Edward F. Moore published a variation of the algorithm, sometimes referred to as the Bellman-Ford–Moore algorithm."
 
 &mdash; Soni Upadhyay, _Simplilearn_, (February 13 2023)
+
+#### Dijkstra's algorithm.
+
+> "Dijkstra's algorithm is a popular algorithms _[sic]_ for solving many single-source shortest path problems having non-negative edge weight in the graphs i.e., it is to find the shortest distance between two vertices on a graph. It was conceived by Dutch computer scientist Edsger W. Dijkstra in 1956."
+
+&mdash; itsadityash, _GeeksforGeeks_, (March 10 2023)
 
 ## I3A. Algorithm Differences
 
@@ -345,7 +345,7 @@ Two data structures that can be used to store packages for delivery are:
 1. **Binary Search Tree:** A binary search tree is a tree data structure in which each node has at most two children, and the left child is always less than the parent, while the right child is always greater than the parent. Binary search trees have efficient search, insertion, and deletion operations, which makes them suitable for storing and retrieving package objects.
 2. **Priority Queue:** A priority queue is an abstract data type that stores elements in a particular order. Each element is assigned a priority and elements with higher priority are dequeued first. Priority queues can be implemented using a variety of data structures such as heaps, binary trees, and arrays. They are useful for storing packages that need to be delivered in a specific order, such as packages with the highest priority or packages that need to be delivered first.
 
-## K2a. Data Structure Differences
+## K2A. Data Structure Differences
 
 #### Binary Search Tree & Chaining Hash Table
 
